@@ -8,6 +8,20 @@
 
 [Product page](https://reallabsprojects.github.io/byte-orbit/) · [معرفی فارسی](https://reallabsprojects.github.io/byte-orbit/fa/)
 
+
+## Interface previews / پیش‌نمایش محیط
+
+### Windows widgets / ویجت‌های ویندوز
+<img src="./docs/assets/dashboard.webp" alt="Byte Orbit widget manager with clock, system monitor, Today's tasks, and quick actions" width="880">
+
+UI preview with sample data · پیش‌نمایش داشبورد و ویجت‌ها با دادهٔ نمونه
+
+### Chrome theme and Byte New Tab / تم و تب جدید کروم
+<img src="./docs/chrome/byte-new-tab.png" alt="Real Labs graphite-and-lime Byte Orbit animated New Tab for desktop Chrome" width="880">
+
+The Graphite + Lime theme and optional animated New Tab are separate. The image shows the optional Byte New Tab. · تصویر، نمای تب متحرک اختیاری بایت را نشان می‌دهد.
+
+[Chrome setup guide / آموزش نصب تم و تب بایت](https://reallabsprojects.github.io/byte-orbit/chrome/)
 ## Get started / شروع
 1. Download the Windows x64 portable ZIP from [Releases](https://github.com/reallabsprojects/byte-orbit/releases/tag/v0.3.1). Extract the whole ZIP into a new writable folder and keep the EXE, `Art/` and configuration together.
 2. Run `ByteOrbit.exe` if allowed by your Windows security policy. If the file is blocked, stop. Do not disable Windows security. Keep existing folders intact.
