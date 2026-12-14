@@ -9,14 +9,14 @@
 main{width:min(1040px,92vw);margin:auto}header{padding:42px 0 24px}h1{font-size:clamp(28px,5.7vw,54px);line-height:1.35;margin:.3em 0}
 h2{font-size:clamp(23px,3vw,32px);line-height:1.4;margin-top:0}p{margin:.5em 0}a{color:#caff29}a:focus-visible{outline:2px solid #caff29;outline-offset:3px}
 .tag{color:#b5f500;font:bold 13px/1.4 Arial,sans-serif;letter-spacing:.11em}
-.lead{font-size:17px;color:#c0cccd;max-width:70ch}.panel{margin:18px 0;background:#1b2023;border:1px solid #303739;padding:clamp(17px,3vw,30px);border-radius:20px}
-.steps{padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.steps li{border:1px solid #38413f;padding:14px;border-radius:13px;background:#15191a}.step{display:block;color:#b5f500;font-weight:bold}
+.lead{font-size:17px;color:#c0cccd;max-width:70ch}.panel{min-width:0;overflow-wrap:anywhere;margin:18px 0;background:#1b2023;border:1px solid #303739;padding:clamp(17px,3vw,30px);border-radius:20px}
+.steps{padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.steps li{min-width:0;overflow-wrap:anywhere;border:1px solid #38413f;padding:14px;border-radius:13px;background:#15191a}.step{display:block;color:#b5f500;font-weight:bold}
 .pill{display:inline-block;padding:8px 14px;border-radius:40px;background:#b5f500;color:#111416;text-decoration:none;font-weight:bold;margin:8px 0}
-code,kbd{display:inline-block;direction:ltr;unicode-bidi:isolate;background:#252d21;border:1px solid #3b4731;line-height:1.6;border-radius:5px;padding:1px 5px;color:#e3f7c7}
+code,kbd{display:inline-block;direction:ltr;unicode-bidi:isolate;max-width:100%;overflow-wrap:anywhere;background:#252d21;border:1px solid #3b4731;line-height:1.6;border-radius:5px;padding:1px 5px;color:#e3f7c7}
 img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #38413f}figure{margin:0}figcaption,small{color:#b8c2c1}
 footer{padding:14px 0 38px}.en{direction:ltr;font-family:Arial,sans-serif}
-@media(max-width:700px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:360px){.steps{grid-template-columns:1fr}}
 </style>
 <main>
