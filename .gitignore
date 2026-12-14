@@ -1,0 +1,6 @@
+*.tmp
+Feed.ini
+Feed.tmp
+Orbit.ini
+*.pdb
+.DS_Store
