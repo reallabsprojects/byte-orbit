@@ -5,3 +5,5 @@ h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(3.2rem,6.1vw,6.35rem);line-height:
 @media(max-width:850px){.hero,.setup{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:390px){.top{flex-wrap:wrap;padding-block:8px;justify-content:center}.cards{grid-template-columns:1fr}.end{flex-wrap:wrap;justify-content:center;padding-block:14px}}
 .cards article img{float:inline-start;margin-inline-end:11px;width:36px;height:36px}.cards article span{display:inline-block;margin-top:8px}.cards article h3{clear:both}.icon-pack{margin-block-start:18px}
+
+html[lang=fa]{font-family:Kalameh,system-ui,"Segoe UI",Tahoma,sans-serif}
