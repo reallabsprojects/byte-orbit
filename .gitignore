@@ -4,3 +4,31 @@ Feed.tmp
 Orbit.ini
 *.pdb
 .DS_Store
+
+
+# New distribution archives belong in Releases, not the default branch.
+# Already-tracked legacy ZIPs remain available for existing website links.
+*.zip
+*.exe
+*.msi
+*.msix
+*.dll
+/build/
+/dist/
+
+# Local profile, caches, debugging output and credentials.
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+credentials.json
+Thumbs.db
+Desktop.ini
