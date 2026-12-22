@@ -5,7 +5,8 @@
 <title>تم کروم ریل لبز | Byte Orbit</title>
 <meta name="description" content="آموزش نصب تم Real Labs Graphite + Lime و تب جدید متحرک Byte Orbit در کروم دسکتاپ.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#111416;color:#f6f8f6;font:16px/1.85 Tahoma,Arial,sans-serif}
+@font-face{font-family:RLKalameh;src:local("Kalameh"),local("Kalameh Regular");font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#111416;color:#f6f8f6;font:16px/1.85 RLKalameh,Tahoma,Arial,sans-serif}
 main{width:min(1040px,92vw);margin:auto}header{padding:42px 0 24px}h1{font-size:clamp(28px,5.7vw,54px);line-height:1.35;margin:.3em 0}
 h2{font-size:clamp(23px,3vw,32px);line-height:1.4;margin-top:0}p{margin:.5em 0}a{color:#caff29}a:focus-visible{outline:2px solid #caff29;outline-offset:3px}
 .tag{color:#b5f500;font:bold 13px/1.4 Arial,sans-serif;letter-spacing:.11em}
@@ -24,7 +25,7 @@ footer{padding:14px 0 38px}.en{direction:ltr;font-family:Arial,sans-serif}
 <p class="tag" dir="ltr">REAL LABS / CHROME DESKTOP</p>
 <h1>تم کروم ریل لبز</h1>
 <p class="lead">ظاهر گرافیتی با سبز لیمویی. تب جدید متحرک بایت جداگانه است و لازم نیست برای استفاده از تم نصبش کنید.</p>
-<p><a class="pill" href="./Real-Labs-Chrome-Theme-1.0.zip" download>دریافت بستهٔ کروم</a> · <a href="#english">English guide</a></p>
+<p><a class="pill" href="https://github.com/reallabsprojects/byte-orbit/releases/download/v0.3.1/Real-Labs-Chrome-Theme-1.0.zip">دریافت بستهٔ کروم ۱٫۰</a> · <a href="https://github.com/reallabsprojects/byte-orbit/releases/download/v0.3.1/SHA256SUMS.txt">فایل SHA-256</a> · <a href="#english">English guide</a></p>
 </header>
 <section class="panel" aria-labelledby="visual">
 <h2 id="visual">تب جدید بایت، پیش از نصب</h2>
@@ -32,6 +33,7 @@ footer{padding:14px 0 38px}.en{direction:ltr;font-family:Arial,sans-serif}
 </section>
 <section class="panel" aria-labelledby="install">
 <h2 id="install">راهنمای نصب روی کروم دسکتاپ</h2>
+<p>قبل از استخراج، هش ZIP را با خط مربوط به همین فایل در SHA256SUMS.txt مقایسه کنید. این بسته جدا از ابزار دسکتاپ ویندوز است.</p>
 <ol class="steps">
 <li><span class="step">۱ / استخراج</span>ZIP را در پوشه‌ای دائمی استخراج کنید. فایل‌ها را داخل ZIP باز نکنید.</li>
 <li><span class="step">۲ / افزونه‌ها</span>در نوار آدرس <code>chrome://extensions</code> را وارد کنید. در همان صفحه <kbd>Developer mode</kbd> را روشن کنید.</li>
@@ -44,6 +46,7 @@ footer{padding:14px 0 38px}.en{direction:ltr;font-family:Arial,sans-serif}
 </section>
 <section class="panel en" id="english" lang="en" aria-labelledby="en-title">
 <h2 id="en-title">Install on desktop Chrome</h2>
+<p><a class="pill" href="https://github.com/reallabsprojects/byte-orbit/releases/download/v0.3.1/Real-Labs-Chrome-Theme-1.0.zip">Download Chrome package 1.0</a> · <a href="https://github.com/reallabsprojects/byte-orbit/releases/download/v0.3.1/SHA256SUMS.txt">SHA-256 file</a>. Compare the downloaded ZIP to its named line before extracting. This is a separate companion package, not the Windows widget.</p>
 <p>Extract the full ZIP. Open <code>chrome://extensions</code>, turn on <b>Developer mode</b> for local unpacked installation, then choose <b>Load unpacked</b> and select <code>01-Theme</code>. Optionally repeat for <code>02-Byte</code> if you want to replace Chrome's New Tab. Keep the unpacked directories. This is not a Chrome Web Store listing; stop if your organization's policy blocks local add-ons.</p>
 <p>For the theme, choose <b>Settings → Appearance → Reset to default</b>. To restore the standard New Tab, disable or remove Byte Orbit in <code>chrome://extensions</code>. The optional New Tab declares no site or history permission. Search terms are sent to Google only when you submit the form.</p>
 </section>

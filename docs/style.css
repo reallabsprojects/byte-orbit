@@ -7,3 +7,8 @@ h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(3.2rem,6.1vw,6.35rem);line-height:
 .cards article img{float:inline-start;margin-inline-end:11px;width:36px;height:36px}.cards article span{display:inline-block;margin-top:8px}.cards article h3{clear:both}.icon-pack{margin-block-start:18px}
 
 html[lang=fa]{font-family:Kalameh,system-ui,"Segoe UI",Tahoma,sans-serif}
+
+@font-face{font-family:RLKalameh;src:local("Kalameh"),local("Kalameh Regular");font-display:swap}
+html[lang=fa]{font-family:RLKalameh,Kalameh,system-ui,"Segoe UI",Tahoma,sans-serif}
+html[lang=fa] .eyebrow{font-family:inherit}
+.verify{margin-block:12px;color:var(--dim);line-height:1.75}.verify code{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;white-space:normal;color:var(--fg)}.setup>*{min-width:0}
