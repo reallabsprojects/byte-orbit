@@ -65,3 +65,5 @@ Optional Windows, media, weather and hardware integrations depend on separately 
 Report the exact app version, Windows version, error text and whether the app was extracted into a fresh folder. Remove personal data before attaching a screenshot. Do **not** post `Orbit.ini` or `Feed.ini` from your own profile.
 
 © Real Labs · Powered by Amir Mirbagheri.
+
+[Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
