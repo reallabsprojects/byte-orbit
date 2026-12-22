@@ -47,7 +47,11 @@ Download the [icon pack from the v0.3.1 release](https://github.com/reallabsproj
 
 [Chrome theme, optional animated New Tab, and bilingual installation guide](https://reallabsprojects.github.io/byte-orbit/chrome/). Download [the 1.0 browser companion ZIP](https://github.com/reallabsprojects/byte-orbit/releases/download/v0.3.1/Real-Labs-Chrome-Theme-1.0.zip) from the release; verify it against the same SHA256SUMS.txt. This is separate from the Windows widget.
 
-Release assets are the canonical download locations. Older direct website ZIP paths are retained for existing links, not used as the destination for new release packages.
+[Complete v0.3.1 release notes / یادداشت کامل انتشار](RELEASE-NOTES-v0.3.1.md).
+
+GitHub Releases is the canonical download location. The two historic website paths (Byte-Orbit-Icon-Pack.zip and chrome/Real-Labs-Chrome-Theme-1.0.zip) were direct download links on the original official site and remain as unchanged compatibility copies of the v0.3.1 assets. New release ZIPs belong only in Releases; do not add them to docs/.
+
+مرجع اصلی دانلود، بخش Releases گیت‌هاب است. دو مسیر قدیمی سایت فقط برای حفظ لینک‌های منتشرشده و بدون تغییر محتوا باقی مانده‌اند. بسته‌های جدید را فقط در Releases منتشر کنید.
 
 ## Rights and third-party notices / حقوق نرم‌افزار
 
