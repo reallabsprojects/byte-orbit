@@ -6,15 +6,16 @@
 
 **Channel:** unsigned technical preview · Windows 10/11 x64 target · portable ZIP. This is not a Microsoft-signed installer, a general-availability build, or investment software.
 
-[Product page](https://reallabsprojects.github.io/byte-orbit/) · [معرفی فارسی](https://reallabsprojects.github.io/byte-orbit/fa/)
+**Latest public version: [v0.3.1 (03.1)](https://github.com/reallabsprojects/byte-orbit/releases/tag/v0.3.1).** Optional integrations and hardware combinations are not all verified. The GitHub-generated repository source archives are not the application source.
 
+[Product page](https://reallabsprojects.github.io/byte-orbit/) · [معرفی فارسی](https://reallabsprojects.github.io/byte-orbit/fa/)
 
 ## Interface previews / پیش‌نمایش محیط
 
 ### Windows widgets / ویجت‌های ویندوز
 <img src="./docs/assets/dashboard.webp" alt="Byte Orbit widget manager with clock, system monitor, Today's tasks, and quick actions" width="880">
 
-UI preview with sample data · پیش‌نمایش داشبورد و ویجت‌ها با دادهٔ نمونه
+Version 03 UI preview with sample data · پیش‌نمایش نسخهٔ ۰۳ داشبورد و ویجت‌ها با دادهٔ نمونه
 
 ### Chrome theme and Byte New Tab / تم و تب جدید کروم
 <img src="./docs/chrome/byte-new-tab.png" alt="Real Labs graphite-and-lime Byte Orbit animated New Tab for desktop Chrome" width="880">
@@ -22,12 +23,13 @@ UI preview with sample data · پیش‌نمایش داشبورد و ویجت‌
 The Graphite + Lime theme and optional animated New Tab are separate. The image shows the optional Byte New Tab. · تصویر، نمای تب متحرک اختیاری بایت را نشان می‌دهد.
 
 [Chrome setup guide / آموزش نصب تم و تب بایت](https://reallabsprojects.github.io/byte-orbit/chrome/)
+
 ## Get started / شروع
-1. Download the Windows x64 portable ZIP from [Releases](https://github.com/reallabsprojects/byte-orbit/releases/tag/v0.3.1). Extract the whole ZIP into a new writable folder and keep the EXE, `Art/` and configuration together.
+1. Download the [Windows x64 portable ZIP](https://github.com/reallabsprojects/byte-orbit/releases/download/v0.3.1/Real-Labs-Byte-Orbit-03.1-Windows-x64-Preview.zip) and [SHA256SUMS.txt](https://github.com/reallabsprojects/byte-orbit/releases/download/v0.3.1/SHA256SUMS.txt) from [Releases](https://github.com/reallabsprojects/byte-orbit/releases/tag/v0.3.1). Compare the ZIP's SHA-256 before use. Extract the whole ZIP into a new writable folder and keep the EXE, `Art/` and configuration together. A checksum is not a publisher signature.
 2. Run `ByteOrbit.exe` if allowed by your Windows security policy. If the file is blocked, stop. Do not disable Windows security. Keep existing folders intact.
 3. **Ctrl + Alt + B** opens Widget Manager; **Ctrl + Alt + H** hides or restores cards. Right-click the tray icon and choose **Exit Byte Orbit** to stop the program.
 
-کل ZIP را استخراج کنید و فایل اجرایی را از همان پوشه باز کنید. این بستهٔ قابل‌حمل نصاب ندارد. فایل‌های قبلی و تنظیمات محافظتی ویندوز را دست نزنید.
+آخرین نسخهٔ عمومی، [۰۳٫۱ (v0.3.1)](https://github.com/reallabsprojects/byte-orbit/releases/tag/v0.3.1)، پرتابل و بدون امضای دیجیتال است. هش ZIP را با فایل SHA256SUMS.txt مطابقت دهید. کل ZIP را استخراج کنید و فایل اجرایی را از همان پوشه باز کنید. این بستهٔ قابل‌حمل نصاب ندارد. فایل‌های قبلی و تنظیمات محافظتی ویندوز را دست نزنید. آرشیو سورس خودکار گیت‌هاب سورس برنامه را شامل نمی‌شود.
 
 ## Eight cards
 - **Clock & Byte:** local time, Solar Hijri date and focus timer
