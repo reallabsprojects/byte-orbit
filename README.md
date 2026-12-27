@@ -67,3 +67,5 @@ Report the exact app version, Windows version, error text and whether the app wa
 © Real Labs · Powered by Amir Mirbagheri.
 
 [Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
+
+[Preview troubleshooting and recovery / راهنمای رفع مشکل و بازگردانی](docs/preview-support.md) · [Contribution guide / راهنمای مشارکت](CONTRIBUTING.md) · [Security reporting / گزارش امنیتی](SECURITY.md).
