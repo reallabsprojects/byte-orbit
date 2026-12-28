@@ -69,3 +69,13 @@ Report the exact app version, Windows version, error text and whether the app wa
 [Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
 
 [Preview troubleshooting and recovery / راهنمای رفع مشکل و بازگردانی](docs/preview-support.md) · [Contribution guide / راهنمای مشارکت](CONTRIBUTING.md) · [Security reporting / گزارش امنیتی](SECURITY.md).
+
+## Start exploring in about 60 seconds
+
+Read v0.3.1 sample widget preview; optional isolated executable evaluation only with exact ZIP checksum and OS security policy; no Byte OS equivalence.
+
+This is a short orientation, not an installation-time promise. Prepare documented prerequisites before running local examples. See the [release readiness checklist](RELEASE_CHECKLIST.md) for known limits and exact version evidence.
+
+[Roadmap and feedback priorities](ROADMAP.md) · [راهنمای فارسی](README.fa.md)
+
+**Feedback:** Report version/OS/DPI and focus/visibility without personal configuration files. [Issues](https://github.com/reallabsprojects/byte-orbit/issues). Use SECURITY for vulnerability reports; no private data.
